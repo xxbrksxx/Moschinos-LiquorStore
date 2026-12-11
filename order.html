@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Your order | Moschino’s Liquor Store</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23161616'/%3E%3Ctext x='32' y='45' text-anchor='middle' font-size='38' fill='%23d9b25f' font-family='Georgia,serif'%3EM%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Manrope:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="css/styles.css">
+<style>
+body{padding-bottom:40px}
+.oc{max-width:680px;margin:28px auto;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:28px 22px}
+@media(min-width:700px){.oc{padding:40px 44px}}
+.big{width:64px;height:64px;border-radius:50%;display:grid;place-items:center;font-size:32px;margin:0 auto 14px;background:#e7f5ec;color:#1f7a45}
+.big.wait{background:#f1f0ec;color:#6f6b64}.big.bad{background:#fdecea;color:#b3261e}
+.oc h1{font-size:34px;margin:0 0 6px;text-align:center;font-weight:700}.oc .sub{text-align:center;color:#4a5568;margin:0 0 20px}
+.refbox{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:12px;text-align:center;margin-bottom:22px}.refbox b{font-size:20px;letter-spacing:.08em}
+.tl{list-style:none;margin:0 0 22px;padding:0}.tl li{display:flex;gap:12px;align-items:flex-start;padding:0 0 18px;position:relative;color:#6f6b64}
+.tl li:not(:last-child):before{content:"";position:absolute;left:11px;top:24px;bottom:0;width:2px;background:var(--line)}
+.tl .d{width:24px;height:24px;border-radius:50%;border:2px solid var(--line);background:#fff;flex:none;display:grid;place-items:center;font-size:12px;color:#fff}
+.tl li.done{color:var(--text)}.tl li.done .d{background:#1f7a45;border-color:#1f7a45}.tl li.now{color:var(--text);font-weight:700}.tl li.now .d{border-color:#1f7a45;box-shadow:0 0 0 4px #e7f5ec}
+.lines .l{display:flex;justify-content:space-between;gap:12px;padding:8px 0;border-bottom:1px solid var(--line);font-size:15px}.lines .t{font-weight:700;border-bottom:0}
+.rider{background:#fff8e6;border:1px solid #f0dca6;border-radius:10px;padding:14px;margin:0 0 22px}.rider a{font-weight:700;text-decoration:underline}
+.acts{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px;justify-content:center}
+.lk{display:grid;gap:10px;max-width:360px;margin:0 auto}
+.err{color:#b3261e;font-size:14px;margin:8px 0 0;text-align:center}
+</style>
+</head>
+<body>
+<header><div class="w bar"><a class="brand" href="index.html"><span class="mk">M</span><span><b class="sf">Moschino’s</b><small>Open for orders</small></span></a><span class="sp"></span><a class="btn alt" href="index.html">Back to the shop</a></div></header>
+<main class="w"><div class="oc" id="box" aria-live="polite"><p class="sub">Loading your order…</p></div></main>
+<script src="js/order.js"></script>
+</body>
+</html>

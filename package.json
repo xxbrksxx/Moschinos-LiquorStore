@@ -1,0 +1,7 @@
+{
+  "name": "moschinos-liquor-store",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Online liquor store with Paystack payments, SMS/email order updates and an order manager",
+  "engines": { "node": ">=18" }
+}
